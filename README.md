@@ -19,7 +19,7 @@ I help businesses, startups, and creators turn complex workflows into clean, rel
 
 | Project | What It Does | Tech Stack |
 | :--- | :--- | :--- |
-| **[Collective Wellness](https://github.com/kkollman87/collective-wellness)** | Cross-platform wellness app for tracking fitness, nutrition, mindfulness habits, and local community events. | Next.js, TypeScript, React, Tailwind CSS |
+| **[Collective Wellness](https://github.com/kkollman87/collective-wellness)** ([Live Demo](https://collective-wellness-zeta.vercel.app)) | Cross-platform wellness app for tracking fitness, nutrition, mindfulness habits, and local community events. | Next.js, TypeScript, React, Tailwind CSS |
 | **Custom E-Commerce & Workflow Platform** *(Private / In Progress)* | Multi-category storefront with user authentication, cart management, and automated order routing. | Next.js, SQL, TypeScript |
 | **Hardware Telemetry & IoT Systems** | Commercial 5G node rack deployments and custom Linux/Raspberry Pi monitoring tools. | Linux, Networking, Raspberry Pi |
 
