@@ -39,5 +39,5 @@ I help businesses, startups, and creators turn complex workflows into clean, rel
 Have a project in mind or need a reliable technical partner? Reach out directly—I typically respond within 24 hours.
 
 * **Email:** [kkollman87@gmail.com](mailto:kkollman87@gmail.com)
-* **LinkedIn:** [https://www.linkedin.com/in/kristopherkollman/]
-* **Freelance / Portfolio:** [https://www.fiverr.com/s/8xKGA1q]
+* **LinkedIn:** [linkedin.com/in/kristopherkollman](https://www.linkedin.com/in/kristopherkollman/)
+* **Freelance / Portfolio:** [Fiverr Profile](https://www.fiverr.com/s/8xKGA1q)
