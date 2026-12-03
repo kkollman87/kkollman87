@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Kris Kollman 👋
 
-<!--
-**kkollman87/kkollman87** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer | UI/UX & Workflow Consultant | IT Systems Specialist**  
+📍 Philadelphia, PA (Available for Remote & Local Freelance)
 
-Here are some ideas to get you started:
+I help businesses, startups, and creators turn complex workflows into clean, reliable web applications and streamlined technical systems. Whether you need a custom Next.js web app, a smoother customer/UI workflow, or hands-on IT and infrastructure support, I focus on practical solutions that ship on time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ How I Can Help You (Freelance Services)
+
+* **Custom Web Applications:** End-to-end development with **Next.js, React, TypeScript, and SQL**—from MVPs to full-featured storefronts and dashboards.
+* **UI/UX & Customer Workflow Consulting:** Auditing clunky user journeys, redesigning interfaces, and automating manual processes (e.g., order routing, POS/vendor integrations).
+* **IT Systems & Infrastructure:** Server rack & network setup, Linux/Raspberry Pi telemetry, smart-home/IoT automation, and technical troubleshooting.
+
+---
+
+### 🚀 Featured Work
+
+| Project | What It Does | Tech Stack |
+| :--- | :--- | :--- |
+| **[Collective Wellness](https://github.com/kkollman87/collective-wellness)** | Cross-platform wellness app for tracking fitness, nutrition, mindfulness habits, and local community events. | Next.js, TypeScript, React, Tailwind CSS |
+| **Custom E-Commerce & Workflow Platform** *(Private / In Progress)* | Multi-category storefront with user authentication, cart management, and automated order routing. | Next.js, SQL, TypeScript |
+| **Hardware Telemetry & IoT Systems** | Commercial 5G node rack deployments and custom Linux/Raspberry Pi monitoring tools. | Linux, Networking, Raspberry Pi |
+
+
+---
+
+### 💻 Core Tech Stack
+
+* **Frontend & Web:** TypeScript, JavaScript, React, Next.js, HTML5, CSS3 / Tailwind CSS
+* **Backend & Data:** Node.js, SQL, REST APIs, Git / GitHub
+* **Systems & Tools:** Linux, Windows Server/11, Android Studio, Home Assistant / IoT, Inkscape
+
+---
+
+### 📫 Let's Work Together
+
+Have a project in mind or need a reliable technical partner? Reach out directly—I typically respond within 24 hours.
+
+* **Email:** [kkollman87@gmail.com](mailto:kkollman87@gmail.com)
+* **LinkedIn:** [https://www.linkedin.com/in/kristopherkollman/]
+* **Freelance / Portfolio:** [https://www.fiverr.com/s/8xKGA1q]
